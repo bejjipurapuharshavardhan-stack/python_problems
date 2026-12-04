@@ -43,11 +43,12 @@ $0 \lt len(s) \le 1000$
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-04T11:58:16.593Z  
+**Submitted:** 2026-12-04T10:49:23.873Z  
 
 ```py
 def swap_case(s):
-    return s.swapcase()
+    change = s.swapcase()
+    return change
 
 
 ```
