@@ -1,3 +1,4 @@
 def swap_case(s):
-    return s.swapcase()
+    change = s.swapcase()
+    return change
 
