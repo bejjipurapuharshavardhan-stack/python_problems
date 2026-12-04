@@ -63,12 +63,22 @@ The one line contains a string consisting of space separated words.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-04T12:03:55.072Z  
+**Submitted:** 2026-12-04T10:53:00.941Z  
 
 ```py
-def split_and_join(line):
-    return "-".join(line.split(" "))
 
+
+def split_and_join(line):
+    res1 = line.split(" ")
+    res2 = "-".join(res1)
+    return res2
+    
+    
+
+if __name__ == '__main__':
+    line = input()
+    result = split_and_join(line)
+    print(result)
 
 ```
 
