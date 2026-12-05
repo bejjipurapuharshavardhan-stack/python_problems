@@ -78,11 +78,11 @@ In the fifth line, print `True` if $S$ has any *uppercase characters*. Otherwise
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-29T16:32:03.070Z  
+**Submitted:** 2026-12-05T04:09:12.852Z  
 
 ```py
 if __name__ == '__main__':
-    s = input()
+    s = input().strip()
     print(any(c.isalnum() for c in s))
     print(any(c.isalpha() for c in s))
     print(any(c.isdigit() for c in s))
