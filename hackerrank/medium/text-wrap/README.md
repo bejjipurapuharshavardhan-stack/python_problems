@@ -43,13 +43,16 @@ The second line contains the width, $max_width$.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T05:08:56.968Z  
+**Submitted:** 2026-12-05T05:13:10.545Z  
 
 ```py
 
-
 def wrap(string, max_width):
-    return textwrap.fill(string, max_width)
+    lines = []
+    for i in range(0, len(string), max_width):
+        lines.append(string[i : i + max_width])
+    return "\n".join(lines)
+
 
 
 
